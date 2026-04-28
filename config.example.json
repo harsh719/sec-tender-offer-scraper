@@ -1,0 +1,7 @@
+{
+    "enableEmailEnrichment": true,
+    "mailsfinderApiKey": "PASTE_YOUR_MAILSFINDER_API_KEY_HERE",
+    "domainResolveConcurrency": 6,
+    "outputCsv": "tender_offers.csv",
+    "outputJson": "tender_offers.json"
+}

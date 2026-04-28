@@ -1,0 +1,11 @@
+{
+    "name": "sec-tender-offer-scraper",
+    "version": "0.1.0",
+    "description": "Standalone Node script: pulls SEC EDGAR SC TO-T (third-party tender offer) filings. Surfaces M&A targets and acquiring offerors. Optional issuer-domain resolution via SearXNG. Single file, zero deps, Node 20+.",
+    "type": "module",
+    "main": "scrape.js",
+    "scripts": {
+        "start": "node scrape.js"
+    },
+    "license": "MIT"
+}
